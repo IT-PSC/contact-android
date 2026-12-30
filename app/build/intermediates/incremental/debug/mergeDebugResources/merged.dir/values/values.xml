@@ -308,9 +308,13 @@
     <string name="call_notification_screening_text">Screening an incoming call</string>
     <string name="contact_missing">This card does not include enough contact information to save.</string>
     <string name="contacts_unavailable">The Contacts app is not available on this device.</string>
+    <string name="invalid_contact">This card could not be read. Try again.</string>
+    <string name="page_load_failed">The namecard site could not be loaded. Check your internet connection and try again.</string>
+    <string name="retry">Retry</string>
     <string name="search_menu_title">Search</string>
     <string name="status_bar_notification_info_overflow">999+</string>
     <string name="untrusted_page">This page is not allowed to open Contacts.</string>
+    <string name="vcf_blocked">This app opens Contacts directly and does not download VCF files.</string>
     <style name="AlertDialog.AppCompat" parent="Base.AlertDialog.AppCompat"/>
     <style name="AlertDialog.AppCompat.Light" parent="Base.AlertDialog.AppCompat.Light"/>
     <style name="Animation.AppCompat.Dialog" parent="Base.Animation.AppCompat.Dialog"/>

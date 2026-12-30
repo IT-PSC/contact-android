@@ -1,9 +1,9 @@
 -- Merging decision tree log ---
 manifest
-ADDED from /Users/mac/Downloads/PSC/contact/contact-android/app/src/main/AndroidManifest.xml:2:1-37:12
-INJECTED from /Users/mac/Downloads/PSC/contact/contact-android/app/src/main/AndroidManifest.xml:2:1-37:12
-INJECTED from /Users/mac/Downloads/PSC/contact/contact-android/app/src/main/AndroidManifest.xml:2:1-37:12
-INJECTED from /Users/mac/Downloads/PSC/contact/contact-android/app/src/main/AndroidManifest.xml:2:1-37:12
+ADDED from /Users/mac/Downloads/PSC/contact/contact-android/app/src/main/AndroidManifest.xml:2:1-43:12
+INJECTED from /Users/mac/Downloads/PSC/contact/contact-android/app/src/main/AndroidManifest.xml:2:1-43:12
+INJECTED from /Users/mac/Downloads/PSC/contact/contact-android/app/src/main/AndroidManifest.xml:2:1-43:12
+INJECTED from /Users/mac/Downloads/PSC/contact/contact-android/app/src/main/AndroidManifest.xml:2:1-43:12
 MERGED from [androidx.appcompat:appcompat-resources:1.7.1] /private/var/folders/h_/8j0t5jjn29b8gcx9421s3vxc0000gn/T/cursor-sandbox-cache/287e19a097c963a794541d18609b4833/gradle/caches/9.6.1/transforms/79332ba285cdf74c038ac94c1f802172/transformed/appcompat-resources-1.7.1/AndroidManifest.xml:2:1-7:12
 MERGED from [androidx.appcompat:appcompat:1.7.1] /private/var/folders/h_/8j0t5jjn29b8gcx9421s3vxc0000gn/T/cursor-sandbox-cache/287e19a097c963a794541d18609b4833/gradle/caches/9.6.1/transforms/2aa3ef722e1334867700e6e44e5910da/transformed/appcompat-1.7.1/AndroidManifest.xml:2:1-7:12
 MERGED from [androidx.fragment:fragment:1.5.4] /private/var/folders/h_/8j0t5jjn29b8gcx9421s3vxc0000gn/T/cursor-sandbox-cache/287e19a097c963a794541d18609b4833/gradle/caches/9.6.1/transforms/397b256e655327667839eafa789c48e5/transformed/fragment-1.5.4/AndroidManifest.xml:17:1-24:12
@@ -55,7 +55,7 @@ ADDED from /Users/mac/Downloads/PSC/contact/contact-android/app/src/main/Android
 	android:name
 		ADDED from /Users/mac/Downloads/PSC/contact/contact-android/app/src/main/AndroidManifest.xml:5:22-76
 queries
-ADDED from /Users/mac/Downloads/PSC/contact/contact-android/app/src/main/AndroidManifest.xml:7:5-16:15
+ADDED from /Users/mac/Downloads/PSC/contact/contact-android/app/src/main/AndroidManifest.xml:7:5-22:15
 intent#action:name:android.intent.action.INSERT+data:mimeType:vnd.android.cursor.dir/contact
 ADDED from /Users/mac/Downloads/PSC/contact/contact-android/app/src/main/AndroidManifest.xml:8:9-11:18
 action#android.intent.action.INSERT
@@ -68,9 +68,19 @@ ADDED from /Users/mac/Downloads/PSC/contact/contact-android/app/src/main/Android
 		ADDED from /Users/mac/Downloads/PSC/contact/contact-android/app/src/main/AndroidManifest.xml:10:19-68
 intent#action:name:android.intent.action.INSERT+data:mimeType:vnd.android.cursor.dir/raw_contact
 ADDED from /Users/mac/Downloads/PSC/contact/contact-android/app/src/main/AndroidManifest.xml:12:9-15:18
+intent#action:name:android.intent.action.INSERT+data:mimeType:vnd.android.cursor.dir/person
+ADDED from /Users/mac/Downloads/PSC/contact/contact-android/app/src/main/AndroidManifest.xml:16:9-19:18
+package#com.huawei.contacts
+ADDED from /Users/mac/Downloads/PSC/contact/contact-android/app/src/main/AndroidManifest.xml:20:9-55
+	android:name
+		ADDED from /Users/mac/Downloads/PSC/contact/contact-android/app/src/main/AndroidManifest.xml:20:18-52
+package#com.android.contacts
+ADDED from /Users/mac/Downloads/PSC/contact/contact-android/app/src/main/AndroidManifest.xml:21:9-56
+	android:name
+		ADDED from /Users/mac/Downloads/PSC/contact/contact-android/app/src/main/AndroidManifest.xml:21:18-53
 application
-ADDED from /Users/mac/Downloads/PSC/contact/contact-android/app/src/main/AndroidManifest.xml:18:5-36:19
-INJECTED from /Users/mac/Downloads/PSC/contact/contact-android/app/src/main/AndroidManifest.xml:18:5-36:19
+ADDED from /Users/mac/Downloads/PSC/contact/contact-android/app/src/main/AndroidManifest.xml:24:5-42:19
+INJECTED from /Users/mac/Downloads/PSC/contact/contact-android/app/src/main/AndroidManifest.xml:24:5-42:19
 MERGED from [androidx.emoji2:emoji2:1.3.0] /private/var/folders/h_/8j0t5jjn29b8gcx9421s3vxc0000gn/T/cursor-sandbox-cache/287e19a097c963a794541d18609b4833/gradle/caches/9.6.1/transforms/b640c498420e802825b8116efc436630/transformed/emoji2-1.3.0/AndroidManifest.xml:23:5-33:19
 MERGED from [androidx.emoji2:emoji2:1.3.0] /private/var/folders/h_/8j0t5jjn29b8gcx9421s3vxc0000gn/T/cursor-sandbox-cache/287e19a097c963a794541d18609b4833/gradle/caches/9.6.1/transforms/b640c498420e802825b8116efc436630/transformed/emoji2-1.3.0/AndroidManifest.xml:23:5-33:19
 MERGED from [androidx.lifecycle:lifecycle-process:2.6.2] /private/var/folders/h_/8j0t5jjn29b8gcx9421s3vxc0000gn/T/cursor-sandbox-cache/287e19a097c963a794541d18609b4833/gradle/caches/9.6.1/transforms/f56cd886522fc61b85ddd81635d48c68/transformed/lifecycle-process-2.6.2/AndroidManifest.xml:23:5-33:19
@@ -88,39 +98,39 @@ MERGED from [androidx.startup:startup-runtime:1.1.1] /private/var/folders/h_/8j0
 	android:appComponentFactory
 		ADDED from [androidx.core:core:1.13.0] /private/var/folders/h_/8j0t5jjn29b8gcx9421s3vxc0000gn/T/cursor-sandbox-cache/287e19a097c963a794541d18609b4833/gradle/caches/9.6.1/transforms/d8feafd9b68db3c41170229665336bb9/transformed/core-1.13.0/AndroidManifest.xml:28:18-86
 	android:supportsRtl
-		ADDED from /Users/mac/Downloads/PSC/contact/contact-android/app/src/main/AndroidManifest.xml:23:9-35
+		ADDED from /Users/mac/Downloads/PSC/contact/contact-android/app/src/main/AndroidManifest.xml:29:9-35
 	android:label
-		ADDED from /Users/mac/Downloads/PSC/contact/contact-android/app/src/main/AndroidManifest.xml:21:9-41
+		ADDED from /Users/mac/Downloads/PSC/contact/contact-android/app/src/main/AndroidManifest.xml:27:9-41
 	android:icon
-		ADDED from /Users/mac/Downloads/PSC/contact/contact-android/app/src/main/AndroidManifest.xml:20:9-45
+		ADDED from /Users/mac/Downloads/PSC/contact/contact-android/app/src/main/AndroidManifest.xml:26:9-45
 	android:allowBackup
-		ADDED from /Users/mac/Downloads/PSC/contact/contact-android/app/src/main/AndroidManifest.xml:19:9-36
+		ADDED from /Users/mac/Downloads/PSC/contact/contact-android/app/src/main/AndroidManifest.xml:25:9-36
 	android:theme
-		ADDED from /Users/mac/Downloads/PSC/contact/contact-android/app/src/main/AndroidManifest.xml:24:9-51
+		ADDED from /Users/mac/Downloads/PSC/contact/contact-android/app/src/main/AndroidManifest.xml:30:9-51
 	android:networkSecurityConfig
-		ADDED from /Users/mac/Downloads/PSC/contact/contact-android/app/src/main/AndroidManifest.xml:22:9-69
+		ADDED from /Users/mac/Downloads/PSC/contact/contact-android/app/src/main/AndroidManifest.xml:28:9-69
 	android:usesCleartextTraffic
-		ADDED from /Users/mac/Downloads/PSC/contact/contact-android/app/src/main/AndroidManifest.xml:25:9-45
+		ADDED from /Users/mac/Downloads/PSC/contact/contact-android/app/src/main/AndroidManifest.xml:31:9-45
 activity#com.sandai.contact.MainActivity
-ADDED from /Users/mac/Downloads/PSC/contact/contact-android/app/src/main/AndroidManifest.xml:26:9-35:20
+ADDED from /Users/mac/Downloads/PSC/contact/contact-android/app/src/main/AndroidManifest.xml:32:9-41:20
 	android:windowSoftInputMode
-		ADDED from /Users/mac/Downloads/PSC/contact/contact-android/app/src/main/AndroidManifest.xml:30:13-55
+		ADDED from /Users/mac/Downloads/PSC/contact/contact-android/app/src/main/AndroidManifest.xml:36:13-55
 	android:exported
-		ADDED from /Users/mac/Downloads/PSC/contact/contact-android/app/src/main/AndroidManifest.xml:28:13-36
+		ADDED from /Users/mac/Downloads/PSC/contact/contact-android/app/src/main/AndroidManifest.xml:34:13-36
 	android:configChanges
-		ADDED from /Users/mac/Downloads/PSC/contact/contact-android/app/src/main/AndroidManifest.xml:29:13-74
+		ADDED from /Users/mac/Downloads/PSC/contact/contact-android/app/src/main/AndroidManifest.xml:35:13-74
 	android:name
-		ADDED from /Users/mac/Downloads/PSC/contact/contact-android/app/src/main/AndroidManifest.xml:27:13-41
+		ADDED from /Users/mac/Downloads/PSC/contact/contact-android/app/src/main/AndroidManifest.xml:33:13-41
 intent-filter#action:name:android.intent.action.MAIN+category:name:android.intent.category.LAUNCHER
-ADDED from /Users/mac/Downloads/PSC/contact/contact-android/app/src/main/AndroidManifest.xml:31:13-34:29
+ADDED from /Users/mac/Downloads/PSC/contact/contact-android/app/src/main/AndroidManifest.xml:37:13-40:29
 action#android.intent.action.MAIN
-ADDED from /Users/mac/Downloads/PSC/contact/contact-android/app/src/main/AndroidManifest.xml:32:17-69
+ADDED from /Users/mac/Downloads/PSC/contact/contact-android/app/src/main/AndroidManifest.xml:38:17-69
 	android:name
-		ADDED from /Users/mac/Downloads/PSC/contact/contact-android/app/src/main/AndroidManifest.xml:32:25-66
+		ADDED from /Users/mac/Downloads/PSC/contact/contact-android/app/src/main/AndroidManifest.xml:38:25-66
 category#android.intent.category.LAUNCHER
-ADDED from /Users/mac/Downloads/PSC/contact/contact-android/app/src/main/AndroidManifest.xml:33:17-77
+ADDED from /Users/mac/Downloads/PSC/contact/contact-android/app/src/main/AndroidManifest.xml:39:17-77
 	android:name
-		ADDED from /Users/mac/Downloads/PSC/contact/contact-android/app/src/main/AndroidManifest.xml:33:27-74
+		ADDED from /Users/mac/Downloads/PSC/contact/contact-android/app/src/main/AndroidManifest.xml:39:27-74
 uses-sdk
 INJECTED from /Users/mac/Downloads/PSC/contact/contact-android/app/src/main/AndroidManifest.xml reason: use-sdk injection requested
 INJECTED from /Users/mac/Downloads/PSC/contact/contact-android/app/src/main/AndroidManifest.xml

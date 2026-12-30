@@ -10,13 +10,17 @@ android {
         applicationId = "com.sandai.contact"
         minSdk = 24
         targetSdk = 36
-        versionCode = 1
-        versionName = "1.0"
+        versionCode = 3
+        versionName = "1.2"
     }
 
     buildTypes {
         debug {
-            buildConfigField("String", "START_URL", "\"http://10.0.2.2:3001/\"")
+            buildConfigField(
+                "String",
+                "START_URL",
+                "\"https://contact-web-8ny2.onrender.com/\"",
+            )
             buildConfigField(
                 "String",
                 "TRUSTED_ORIGINS",
