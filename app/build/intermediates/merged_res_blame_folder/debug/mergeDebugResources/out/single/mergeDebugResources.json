@@ -1,0 +1,14 @@
+[
+    {
+        "merged": "com.sandai.contact.app-debug-3:/drawable_ic_launcher.xml.flat",
+        "source": "com.sandai.contact.app-main-5:/drawable/ic_launcher.xml"
+    },
+    {
+        "merged": "com.sandai.contact.app-debug-3:/layout_activity_main.xml.flat",
+        "source": "com.sandai.contact.app-main-5:/layout/activity_main.xml"
+    },
+    {
+        "merged": "com.sandai.contact.app-debug-3:/xml_network_security_config.xml.flat",
+        "source": "com.sandai.contact.app-main-5:/xml/network_security_config.xml"
+    }
+]

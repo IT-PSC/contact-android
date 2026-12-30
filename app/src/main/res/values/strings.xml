@@ -1,0 +1,7 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">SANDAI Contact</string>
+    <string name="contacts_unavailable">The Contacts app is not available on this device.</string>
+    <string name="contact_missing">This card does not include enough contact information to save.</string>
+    <string name="untrusted_page">This page is not allowed to open Contacts.</string>
+</resources>

@@ -1,0 +1,10 @@
+com.sandai.contact
+drawable ic_launcher
+id webView
+layout activity_main
+string app_name
+string contact_missing
+string contacts_unavailable
+string untrusted_page
+style Theme_SandaiContact
+xml network_security_config
