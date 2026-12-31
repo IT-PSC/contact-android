@@ -1,14 +1,11 @@
 package com.sandai.contact
 
 import android.annotation.SuppressLint
-import android.content.ActivityNotFoundException
-import android.content.ContentValues
 import android.content.Intent
 import android.graphics.Bitmap
 import android.net.Uri
 import android.net.http.SslError
 import android.os.Bundle
-import android.provider.ContactsContract
 import java.util.concurrent.CountDownLatch
 import java.util.concurrent.TimeUnit
 import android.util.Log
@@ -28,13 +25,13 @@ import android.widget.TextView
 import android.widget.Toast
 import androidx.activity.OnBackPressedCallback
 import androidx.appcompat.app.AppCompatActivity
-import org.json.JSONArray
 import org.json.JSONObject
 
 class MainActivity : AppCompatActivity() {
     private lateinit var webView: WebView
     private lateinit var errorPanel: LinearLayout
     private lateinit var errorMessage: TextView
+    private lateinit var contactLauncher: ContactInsertLauncher
     private val trustedOrigins: Set<String> by lazy {
         BuildConfig.TRUSTED_ORIGINS
             .split(",")
@@ -57,9 +54,15 @@ class MainActivity : AppCompatActivity() {
         webView = findViewById(R.id.webView)
         errorPanel = findViewById(R.id.errorPanel)
         errorMessage = findViewById(R.id.errorMessage)
+        contactLauncher = ContactInsertLauncher(this)
         findViewById<Button>(R.id.retryButton).setOnClickListener {
             hideLoadError()
             webView.loadUrl(lastRequestedUrl.ifBlank { BuildConfig.START_URL })
+        }
+
+        val support = DeviceCapability.report(this)
+        if (!support.contactsInsertAvailable) {
+            Log.w(TAG, "Contacts INSERT is not available at launch: ${support.summary()}")
         }
 
         WebView.setWebContentsDebuggingEnabled(BuildConfig.DEBUG)
@@ -201,7 +204,7 @@ class MainActivity : AppCompatActivity() {
                 return result(false, "untrusted_origin")
             }
 
-            val payload = parsePayload(payloadJson)
+            val payload = ContactPayload.parse(payloadJson)
             if (payload == null) {
                 showToast(R.string.invalid_contact)
                 return result(false, "invalid_payload")
@@ -228,193 +231,16 @@ class MainActivity : AppCompatActivity() {
     }
 
     private fun launchContactsEditor(payload: ContactPayload): Boolean {
-        for (intent in buildInsertAttempts(payload)) {
-            try {
-                startActivity(intent)
-                Log.i(
-                    TAG,
-                    "Launched native Contacts ACTION_INSERT type=${intent.type} package=${intent.`package`}",
-                )
-                return true
-            } catch (error: ActivityNotFoundException) {
-                Log.w(TAG, "Contacts ACTION_INSERT candidate failed", error)
-            } catch (error: SecurityException) {
-                Log.w(TAG, "Contacts ACTION_INSERT was blocked", error)
+        val result = contactLauncher.launch(payload)
+        if (!result.launched) {
+            val message = if (DeviceCapability.isHarmonyOsNextLikely()) {
+                R.string.contacts_unavailable_harmony
+            } else {
+                R.string.contacts_unavailable
             }
+            Toast.makeText(this, message, Toast.LENGTH_LONG).show()
         }
-        Toast.makeText(this, R.string.contacts_unavailable, Toast.LENGTH_LONG).show()
-        return false
-    }
-
-    private fun parsePayload(payloadJson: String): ContactPayload? {
-        return try {
-            val json = JSONObject(payloadJson)
-            val phones = mutableListOf<String>()
-            val phoneArray = json.optJSONArray("phones") ?: JSONArray()
-            for (index in 0 until phoneArray.length()) {
-                val phone = phoneArray.optString(index).trim()
-                if (phone.isNotEmpty()) phones.add(phone)
-            }
-            ContactPayload(
-                name = json.optString("name").trim(),
-                phones = phones,
-                email = json.optString("email").trim(),
-                company = json.optString("company").trim(),
-                title = json.optString("title").trim(),
-                notes = json.optString("notes").trim(),
-            )
-        } catch (error: Exception) {
-            Log.e(TAG, "Invalid contact payload", error)
-            null
-        }
-    }
-
-    private fun buildInsertAttempts(payload: ContactPayload): List<Intent> {
-        val mimeTypes = listOf(
-            ContactsContract.Contacts.CONTENT_TYPE,
-            ContactsContract.RawContacts.CONTENT_TYPE,
-            "vnd.android.cursor.dir/person",
-        )
-        val packages = listOf("com.huawei.contacts", "com.android.contacts", null)
-        val attempts = mutableListOf<Intent>()
-        for (mimeType in mimeTypes) {
-            for (packageName in packages) {
-                attempts.add(buildInsertIntent(payload, mimeType, packageName))
-            }
-        }
-        return attempts
-    }
-
-    private fun buildInsertIntent(
-        payload: ContactPayload,
-        mimeType: String,
-        packageName: String?,
-    ): Intent {
-        return Intent(Intent.ACTION_INSERT).apply {
-            type = mimeType
-            addCategory(Intent.CATEGORY_DEFAULT)
-            if (!packageName.isNullOrBlank()) {
-                setPackage(packageName)
-            }
-            putExtra("finishActivityOnSaveCompleted", true)
-            putExtraIfPresent(ContactsContract.Intents.Insert.NAME, payload.name)
-            putExtraIfPresent(ContactsContract.Intents.Insert.PHONE, payload.phones.getOrNull(0))
-            if (!payload.phones.getOrNull(0).isNullOrBlank()) {
-                putExtra(
-                    ContactsContract.Intents.Insert.PHONE_TYPE,
-                    ContactsContract.CommonDataKinds.Phone.TYPE_MOBILE,
-                )
-            }
-            putExtraIfPresent(
-                ContactsContract.Intents.Insert.SECONDARY_PHONE,
-                payload.phones.getOrNull(1),
-            )
-            putExtraIfPresent(
-                ContactsContract.Intents.Insert.TERTIARY_PHONE,
-                payload.phones.getOrNull(2),
-            )
-            putExtraIfPresent(ContactsContract.Intents.Insert.EMAIL, payload.email)
-            if (payload.email.isNotEmpty()) {
-                putExtra(
-                    ContactsContract.Intents.Insert.EMAIL_TYPE,
-                    ContactsContract.CommonDataKinds.Email.TYPE_WORK,
-                )
-            }
-            putExtraIfPresent(ContactsContract.Intents.Insert.COMPANY, payload.company)
-            putExtraIfPresent(ContactsContract.Intents.Insert.JOB_TITLE, payload.title)
-            putExtraIfPresent(ContactsContract.Intents.Insert.NOTES, payload.notes)
-            val data = buildInsertData(payload)
-            if (data.isNotEmpty()) {
-                putParcelableArrayListExtra(ContactsContract.Intents.Insert.DATA, data)
-            }
-        }
-    }
-
-    private fun buildInsertData(payload: ContactPayload): ArrayList<ContentValues> {
-        val data = ArrayList<ContentValues>()
-        if (payload.name.isNotEmpty()) {
-            data.add(
-                ContentValues().apply {
-                    put(
-                        ContactsContract.Data.MIMETYPE,
-                        ContactsContract.CommonDataKinds.StructuredName.CONTENT_ITEM_TYPE,
-                    )
-                    put(
-                        ContactsContract.CommonDataKinds.StructuredName.DISPLAY_NAME,
-                        payload.name,
-                    )
-                },
-            )
-        }
-        if (payload.company.isNotEmpty() || payload.title.isNotEmpty()) {
-            data.add(
-                ContentValues().apply {
-                    put(
-                        ContactsContract.Data.MIMETYPE,
-                        ContactsContract.CommonDataKinds.Organization.CONTENT_ITEM_TYPE,
-                    )
-                    putExtraIfPresent(
-                        this,
-                        ContactsContract.CommonDataKinds.Organization.COMPANY,
-                        payload.company,
-                    )
-                    putExtraIfPresent(
-                        this,
-                        ContactsContract.CommonDataKinds.Organization.TITLE,
-                        payload.title,
-                    )
-                    put(
-                        ContactsContract.CommonDataKinds.Organization.TYPE,
-                        ContactsContract.CommonDataKinds.Organization.TYPE_WORK,
-                    )
-                },
-            )
-        }
-        payload.phones.forEach { phone ->
-            data.add(
-                ContentValues().apply {
-                    put(
-                        ContactsContract.Data.MIMETYPE,
-                        ContactsContract.CommonDataKinds.Phone.CONTENT_ITEM_TYPE,
-                    )
-                    put(ContactsContract.CommonDataKinds.Phone.NUMBER, phone)
-                    put(
-                        ContactsContract.CommonDataKinds.Phone.TYPE,
-                        ContactsContract.CommonDataKinds.Phone.TYPE_MOBILE,
-                    )
-                },
-            )
-        }
-        if (payload.email.isNotEmpty()) {
-            data.add(
-                ContentValues().apply {
-                    put(
-                        ContactsContract.Data.MIMETYPE,
-                        ContactsContract.CommonDataKinds.Email.CONTENT_ITEM_TYPE,
-                    )
-                    put(ContactsContract.CommonDataKinds.Email.ADDRESS, payload.email)
-                    put(
-                        ContactsContract.CommonDataKinds.Email.TYPE,
-                        ContactsContract.CommonDataKinds.Email.TYPE_WORK,
-                    )
-                },
-            )
-        }
-        return data
-    }
-
-    private fun putExtraIfPresent(values: ContentValues, key: String, value: String) {
-        val trimmed = value.trim()
-        if (trimmed.isNotEmpty()) {
-            values.put(key, trimmed)
-        }
-    }
-
-    private fun Intent.putExtraIfPresent(key: String, value: String?) {
-        val trimmed = value?.trim().orEmpty()
-        if (trimmed.isNotEmpty()) {
-            putExtra(key, trimmed)
-        }
+        return result.launched
     }
 
     private fun blockVcardDownloads(): DownloadListener {
@@ -489,22 +315,6 @@ class MainActivity : AppCompatActivity() {
         val json = JSONObject().put("ok", ok)
         if (!error.isNullOrBlank()) json.put("error", error)
         return json.toString()
-    }
-
-    private data class ContactPayload(
-        val name: String,
-        val phones: List<String>,
-        val email: String,
-        val company: String,
-        val title: String,
-        val notes: String,
-    ) {
-        fun hasUsableField(): Boolean {
-            return name.isNotEmpty() ||
-                phones.isNotEmpty() ||
-                email.isNotEmpty() ||
-                company.isNotEmpty()
-        }
     }
 
     companion object {

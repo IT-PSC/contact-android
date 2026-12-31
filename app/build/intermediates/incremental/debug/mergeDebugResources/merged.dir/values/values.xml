@@ -308,6 +308,7 @@
     <string name="call_notification_screening_text">Screening an incoming call</string>
     <string name="contact_missing">This card does not include enough contact information to save.</string>
     <string name="contacts_unavailable">The Contacts app is not available on this device.</string>
+    <string name="contacts_unavailable_harmony">This device does not expose an Android Contacts editor. Add To Contact cannot open Contacts here.</string>
     <string name="invalid_contact">This card could not be read. Try again.</string>
     <string name="page_load_failed">The namecard site could not be loaded. Check your internet connection and try again.</string>
     <string name="retry">Retry</string>

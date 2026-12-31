@@ -5,4 +5,4 @@ com.sandai.contact.app-packageDebugResources-3 /Users/mac/Downloads/PSC/contact/
 com.sandai.contact.app-debug-4 /Users/mac/Downloads/PSC/contact/contact-android/app/build/intermediates/merged_res/debug/mergeDebugResources
 com.sandai.contact.app-debug-5 /Users/mac/Downloads/PSC/contact/contact-android/app/src/debug/res
 com.sandai.contact.app-main-6 /Users/mac/Downloads/PSC/contact/contact-android/app/src/main/res
-gradleHome-0 /private/var/folders/h_/8j0t5jjn29b8gcx9421s3vxc0000gn/T/cursor-sandbox-cache/287e19a097c963a794541d18609b4833/gradle
+gradleHome-0 /private/var/folders/h_/8j0t5jjn29b8gcx9421s3vxc0000gn/T/cursor-sandbox-cache/64447c5c1550606edc7ed08b09fd5081/gradle

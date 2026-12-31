@@ -7,6 +7,7 @@ int layout activity_main 0x0
 int string app_name 0x0
 int string contact_missing 0x0
 int string contacts_unavailable 0x0
+int string contacts_unavailable_harmony 0x0
 int string invalid_contact 0x0
 int string page_load_failed 0x0
 int string retry 0x0

@@ -9,6 +9,7 @@ layout activity_main
 string app_name
 string contact_missing
 string contacts_unavailable
+string contacts_unavailable_harmony
 string invalid_contact
 string page_load_failed
 string retry

@@ -1,8 +1,8 @@
 <?xml version="1.0" encoding="utf-8"?>
 <manifest xmlns:android="http://schemas.android.com/apk/res/android"
     package="com.sandai.contact"
-    android:versionCode="3"
-    android:versionName="1.2" >
+    android:versionCode="4"
+    android:versionName="1.3" >
 
     <uses-sdk
         android:minSdkVersion="24"
@@ -27,9 +27,44 @@
 
             <data android:mimeType="vnd.android.cursor.dir/person" />
         </intent>
+        <intent>
+            <action android:name="android.intent.action.INSERT" />
 
-        <package android:name="com.huawei.contacts" />
+            <data
+                android:host="com.android.contacts"
+                android:scheme="content" />
+        </intent>
+        <intent>
+            <action android:name="android.intent.action.INSERT_OR_EDIT" />
+
+            <data android:mimeType="vnd.android.cursor.item/contact" />
+        </intent>
+        <intent>
+            <action android:name="android.intent.action.INSERT_OR_EDIT" />
+
+            <data android:mimeType="vnd.android.cursor.dir/contact" />
+        </intent>
+
+        <package android:name="com.google.android.contacts" />
         <package android:name="com.android.contacts" />
+        <package android:name="com.samsung.android.app.contacts" />
+        <package android:name="com.samsung.android.contacts" />
+        <package android:name="com.huawei.contacts" />
+        <package android:name="com.hihonor.contacts" />
+        <package android:name="com.miui.contacts" />
+        <package android:name="com.xiaomi.contacts" />
+        <package android:name="com.coloros.contacts" />
+        <package android:name="com.oplus.contacts" />
+        <package android:name="com.oneplus.contacts" />
+        <package android:name="com.vivo.contacts" />
+        <package android:name="com.iqoo.contacts" />
+        <package android:name="com.sonymobile.android.contacts" />
+        <package android:name="com.motorola.contacts" />
+        <package android:name="com.asus.contacts" />
+        <package android:name="com.lge.contacts" />
+        <package android:name="com.htc.contacts" />
+        <package android:name="com.transsion.contacts" />
+        <package android:name="com.android.contacts.honor" />
     </queries>
 
     <permission

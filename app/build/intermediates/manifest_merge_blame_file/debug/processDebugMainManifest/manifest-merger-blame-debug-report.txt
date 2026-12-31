@@ -1,8 +1,8 @@
 1<?xml version="1.0" encoding="utf-8"?>
 2<manifest xmlns:android="http://schemas.android.com/apk/res/android"
 3    package="com.sandai.contact"
-4    android:versionCode="3"
-5    android:versionName="1.2" >
+4    android:versionCode="4"
+5    android:versionName="1.3" >
 6
 7    <uses-sdk
 7-->INJECTED
@@ -19,7 +19,7 @@
 12-->/Users/mac/Downloads/PSC/contact/contact-android/app/src/main/AndroidManifest.xml:5:22-76
 13
 14    <queries>
-14-->/Users/mac/Downloads/PSC/contact/contact-android/app/src/main/AndroidManifest.xml:7:5-22:15
+14-->/Users/mac/Downloads/PSC/contact/contact-android/app/src/main/AndroidManifest.xml:7:5-52:15
 15        <intent>
 15-->/Users/mac/Downloads/PSC/contact/contact-android/app/src/main/AndroidManifest.xml:8:9-11:18
 16            <action android:name="android.intent.action.INSERT" />
@@ -50,134 +50,221 @@
 28-->/Users/mac/Downloads/PSC/contact/contact-android/app/src/main/AndroidManifest.xml:10:13-71
 28-->/Users/mac/Downloads/PSC/contact/contact-android/app/src/main/AndroidManifest.xml:10:19-68
 29        </intent>
-30
-31        <package android:name="com.huawei.contacts" />
-31-->/Users/mac/Downloads/PSC/contact/contact-android/app/src/main/AndroidManifest.xml:20:9-55
-31-->/Users/mac/Downloads/PSC/contact/contact-android/app/src/main/AndroidManifest.xml:20:18-52
-32        <package android:name="com.android.contacts" />
-32-->/Users/mac/Downloads/PSC/contact/contact-android/app/src/main/AndroidManifest.xml:21:9-56
-32-->/Users/mac/Downloads/PSC/contact/contact-android/app/src/main/AndroidManifest.xml:21:18-53
-33    </queries>
-34
-35    <permission
-35-->[androidx.core:core:1.13.0] /private/var/folders/h_/8j0t5jjn29b8gcx9421s3vxc0000gn/T/cursor-sandbox-cache/287e19a097c963a794541d18609b4833/gradle/caches/9.6.1/transforms/d8feafd9b68db3c41170229665336bb9/transformed/core-1.13.0/AndroidManifest.xml:22:5-24:47
-36        android:name="com.sandai.contact.DYNAMIC_RECEIVER_NOT_EXPORTED_PERMISSION"
-36-->[androidx.core:core:1.13.0] /private/var/folders/h_/8j0t5jjn29b8gcx9421s3vxc0000gn/T/cursor-sandbox-cache/287e19a097c963a794541d18609b4833/gradle/caches/9.6.1/transforms/d8feafd9b68db3c41170229665336bb9/transformed/core-1.13.0/AndroidManifest.xml:23:9-81
-37        android:protectionLevel="signature" />
-37-->[androidx.core:core:1.13.0] /private/var/folders/h_/8j0t5jjn29b8gcx9421s3vxc0000gn/T/cursor-sandbox-cache/287e19a097c963a794541d18609b4833/gradle/caches/9.6.1/transforms/d8feafd9b68db3c41170229665336bb9/transformed/core-1.13.0/AndroidManifest.xml:24:9-44
-38
-39    <uses-permission android:name="com.sandai.contact.DYNAMIC_RECEIVER_NOT_EXPORTED_PERMISSION" />
-39-->[androidx.core:core:1.13.0] /private/var/folders/h_/8j0t5jjn29b8gcx9421s3vxc0000gn/T/cursor-sandbox-cache/287e19a097c963a794541d18609b4833/gradle/caches/9.6.1/transforms/d8feafd9b68db3c41170229665336bb9/transformed/core-1.13.0/AndroidManifest.xml:26:5-97
-39-->[androidx.core:core:1.13.0] /private/var/folders/h_/8j0t5jjn29b8gcx9421s3vxc0000gn/T/cursor-sandbox-cache/287e19a097c963a794541d18609b4833/gradle/caches/9.6.1/transforms/d8feafd9b68db3c41170229665336bb9/transformed/core-1.13.0/AndroidManifest.xml:26:22-94
-40
-41    <application
-41-->/Users/mac/Downloads/PSC/contact/contact-android/app/src/main/AndroidManifest.xml:24:5-42:19
-42        android:allowBackup="false"
-42-->/Users/mac/Downloads/PSC/contact/contact-android/app/src/main/AndroidManifest.xml:25:9-36
-43        android:appComponentFactory="androidx.core.app.CoreComponentFactory"
-43-->[androidx.core:core:1.13.0] /private/var/folders/h_/8j0t5jjn29b8gcx9421s3vxc0000gn/T/cursor-sandbox-cache/287e19a097c963a794541d18609b4833/gradle/caches/9.6.1/transforms/d8feafd9b68db3c41170229665336bb9/transformed/core-1.13.0/AndroidManifest.xml:28:18-86
-44        android:debuggable="true"
-45        android:extractNativeLibs="false"
-45-->INJECTED
-46        android:icon="@drawable/ic_launcher"
-46-->/Users/mac/Downloads/PSC/contact/contact-android/app/src/main/AndroidManifest.xml:26:9-45
-47        android:label="@string/app_name"
-47-->/Users/mac/Downloads/PSC/contact/contact-android/app/src/main/AndroidManifest.xml:27:9-41
-48        android:networkSecurityConfig="@xml/network_security_config"
-48-->/Users/mac/Downloads/PSC/contact/contact-android/app/src/main/AndroidManifest.xml:28:9-69
-49        android:supportsRtl="true"
-49-->/Users/mac/Downloads/PSC/contact/contact-android/app/src/main/AndroidManifest.xml:29:9-35
-50        android:theme="@style/Theme.SandaiContact"
-50-->/Users/mac/Downloads/PSC/contact/contact-android/app/src/main/AndroidManifest.xml:30:9-51
-51        android:usesCleartextTraffic="false" >
-51-->/Users/mac/Downloads/PSC/contact/contact-android/app/src/main/AndroidManifest.xml:31:9-45
-52        <activity
-52-->/Users/mac/Downloads/PSC/contact/contact-android/app/src/main/AndroidManifest.xml:32:9-41:20
-53            android:name="com.sandai.contact.MainActivity"
-53-->/Users/mac/Downloads/PSC/contact/contact-android/app/src/main/AndroidManifest.xml:33:13-41
-54            android:configChanges="orientation|screenSize|keyboardHidden"
-54-->/Users/mac/Downloads/PSC/contact/contact-android/app/src/main/AndroidManifest.xml:35:13-74
-55            android:exported="true"
-55-->/Users/mac/Downloads/PSC/contact/contact-android/app/src/main/AndroidManifest.xml:34:13-36
-56            android:windowSoftInputMode="adjustResize" >
-56-->/Users/mac/Downloads/PSC/contact/contact-android/app/src/main/AndroidManifest.xml:36:13-55
-57            <intent-filter>
-57-->/Users/mac/Downloads/PSC/contact/contact-android/app/src/main/AndroidManifest.xml:37:13-40:29
-58                <action android:name="android.intent.action.MAIN" />
-58-->/Users/mac/Downloads/PSC/contact/contact-android/app/src/main/AndroidManifest.xml:38:17-69
-58-->/Users/mac/Downloads/PSC/contact/contact-android/app/src/main/AndroidManifest.xml:38:25-66
-59
-60                <category android:name="android.intent.category.LAUNCHER" />
-60-->/Users/mac/Downloads/PSC/contact/contact-android/app/src/main/AndroidManifest.xml:39:17-77
-60-->/Users/mac/Downloads/PSC/contact/contact-android/app/src/main/AndroidManifest.xml:39:27-74
-61            </intent-filter>
-62        </activity>
-63
-64        <provider
-64-->[androidx.emoji2:emoji2:1.3.0] /private/var/folders/h_/8j0t5jjn29b8gcx9421s3vxc0000gn/T/cursor-sandbox-cache/287e19a097c963a794541d18609b4833/gradle/caches/9.6.1/transforms/b640c498420e802825b8116efc436630/transformed/emoji2-1.3.0/AndroidManifest.xml:24:9-32:20
-65            android:name="androidx.startup.InitializationProvider"
-65-->[androidx.emoji2:emoji2:1.3.0] /private/var/folders/h_/8j0t5jjn29b8gcx9421s3vxc0000gn/T/cursor-sandbox-cache/287e19a097c963a794541d18609b4833/gradle/caches/9.6.1/transforms/b640c498420e802825b8116efc436630/transformed/emoji2-1.3.0/AndroidManifest.xml:25:13-67
-66            android:authorities="com.sandai.contact.androidx-startup"
-66-->[androidx.emoji2:emoji2:1.3.0] /private/var/folders/h_/8j0t5jjn29b8gcx9421s3vxc0000gn/T/cursor-sandbox-cache/287e19a097c963a794541d18609b4833/gradle/caches/9.6.1/transforms/b640c498420e802825b8116efc436630/transformed/emoji2-1.3.0/AndroidManifest.xml:26:13-68
-67            android:exported="false" >
-67-->[androidx.emoji2:emoji2:1.3.0] /private/var/folders/h_/8j0t5jjn29b8gcx9421s3vxc0000gn/T/cursor-sandbox-cache/287e19a097c963a794541d18609b4833/gradle/caches/9.6.1/transforms/b640c498420e802825b8116efc436630/transformed/emoji2-1.3.0/AndroidManifest.xml:27:13-37
-68            <meta-data
-68-->[androidx.emoji2:emoji2:1.3.0] /private/var/folders/h_/8j0t5jjn29b8gcx9421s3vxc0000gn/T/cursor-sandbox-cache/287e19a097c963a794541d18609b4833/gradle/caches/9.6.1/transforms/b640c498420e802825b8116efc436630/transformed/emoji2-1.3.0/AndroidManifest.xml:29:13-31:52
-69                android:name="androidx.emoji2.text.EmojiCompatInitializer"
-69-->[androidx.emoji2:emoji2:1.3.0] /private/var/folders/h_/8j0t5jjn29b8gcx9421s3vxc0000gn/T/cursor-sandbox-cache/287e19a097c963a794541d18609b4833/gradle/caches/9.6.1/transforms/b640c498420e802825b8116efc436630/transformed/emoji2-1.3.0/AndroidManifest.xml:30:17-75
-70                android:value="androidx.startup" />
-70-->[androidx.emoji2:emoji2:1.3.0] /private/var/folders/h_/8j0t5jjn29b8gcx9421s3vxc0000gn/T/cursor-sandbox-cache/287e19a097c963a794541d18609b4833/gradle/caches/9.6.1/transforms/b640c498420e802825b8116efc436630/transformed/emoji2-1.3.0/AndroidManifest.xml:31:17-49
-71            <meta-data
-71-->[androidx.lifecycle:lifecycle-process:2.6.2] /private/var/folders/h_/8j0t5jjn29b8gcx9421s3vxc0000gn/T/cursor-sandbox-cache/287e19a097c963a794541d18609b4833/gradle/caches/9.6.1/transforms/f56cd886522fc61b85ddd81635d48c68/transformed/lifecycle-process-2.6.2/AndroidManifest.xml:29:13-31:52
-72                android:name="androidx.lifecycle.ProcessLifecycleInitializer"
-72-->[androidx.lifecycle:lifecycle-process:2.6.2] /private/var/folders/h_/8j0t5jjn29b8gcx9421s3vxc0000gn/T/cursor-sandbox-cache/287e19a097c963a794541d18609b4833/gradle/caches/9.6.1/transforms/f56cd886522fc61b85ddd81635d48c68/transformed/lifecycle-process-2.6.2/AndroidManifest.xml:30:17-78
-73                android:value="androidx.startup" />
-73-->[androidx.lifecycle:lifecycle-process:2.6.2] /private/var/folders/h_/8j0t5jjn29b8gcx9421s3vxc0000gn/T/cursor-sandbox-cache/287e19a097c963a794541d18609b4833/gradle/caches/9.6.1/transforms/f56cd886522fc61b85ddd81635d48c68/transformed/lifecycle-process-2.6.2/AndroidManifest.xml:31:17-49
-74            <meta-data
-74-->[androidx.profileinstaller:profileinstaller:1.4.0] /private/var/folders/h_/8j0t5jjn29b8gcx9421s3vxc0000gn/T/cursor-sandbox-cache/287e19a097c963a794541d18609b4833/gradle/caches/9.6.1/transforms/89552a64ba6df723162d700045c0ed6d/transformed/profileinstaller-1.4.0/AndroidManifest.xml:29:13-31:52
-75                android:name="androidx.profileinstaller.ProfileInstallerInitializer"
-75-->[androidx.profileinstaller:profileinstaller:1.4.0] /private/var/folders/h_/8j0t5jjn29b8gcx9421s3vxc0000gn/T/cursor-sandbox-cache/287e19a097c963a794541d18609b4833/gradle/caches/9.6.1/transforms/89552a64ba6df723162d700045c0ed6d/transformed/profileinstaller-1.4.0/AndroidManifest.xml:30:17-85
-76                android:value="androidx.startup" />
-76-->[androidx.profileinstaller:profileinstaller:1.4.0] /private/var/folders/h_/8j0t5jjn29b8gcx9421s3vxc0000gn/T/cursor-sandbox-cache/287e19a097c963a794541d18609b4833/gradle/caches/9.6.1/transforms/89552a64ba6df723162d700045c0ed6d/transformed/profileinstaller-1.4.0/AndroidManifest.xml:31:17-49
-77        </provider>
-78
-79        <receiver
-79-->[androidx.profileinstaller:profileinstaller:1.4.0] /private/var/folders/h_/8j0t5jjn29b8gcx9421s3vxc0000gn/T/cursor-sandbox-cache/287e19a097c963a794541d18609b4833/gradle/caches/9.6.1/transforms/89552a64ba6df723162d700045c0ed6d/transformed/profileinstaller-1.4.0/AndroidManifest.xml:34:9-52:20
-80            android:name="androidx.profileinstaller.ProfileInstallReceiver"
-80-->[androidx.profileinstaller:profileinstaller:1.4.0] /private/var/folders/h_/8j0t5jjn29b8gcx9421s3vxc0000gn/T/cursor-sandbox-cache/287e19a097c963a794541d18609b4833/gradle/caches/9.6.1/transforms/89552a64ba6df723162d700045c0ed6d/transformed/profileinstaller-1.4.0/AndroidManifest.xml:35:13-76
-81            android:directBootAware="false"
-81-->[androidx.profileinstaller:profileinstaller:1.4.0] /private/var/folders/h_/8j0t5jjn29b8gcx9421s3vxc0000gn/T/cursor-sandbox-cache/287e19a097c963a794541d18609b4833/gradle/caches/9.6.1/transforms/89552a64ba6df723162d700045c0ed6d/transformed/profileinstaller-1.4.0/AndroidManifest.xml:36:13-44
-82            android:enabled="true"
-82-->[androidx.profileinstaller:profileinstaller:1.4.0] /private/var/folders/h_/8j0t5jjn29b8gcx9421s3vxc0000gn/T/cursor-sandbox-cache/287e19a097c963a794541d18609b4833/gradle/caches/9.6.1/transforms/89552a64ba6df723162d700045c0ed6d/transformed/profileinstaller-1.4.0/AndroidManifest.xml:37:13-35
-83            android:exported="true"
-83-->[androidx.profileinstaller:profileinstaller:1.4.0] /private/var/folders/h_/8j0t5jjn29b8gcx9421s3vxc0000gn/T/cursor-sandbox-cache/287e19a097c963a794541d18609b4833/gradle/caches/9.6.1/transforms/89552a64ba6df723162d700045c0ed6d/transformed/profileinstaller-1.4.0/AndroidManifest.xml:38:13-36
-84            android:permission="android.permission.DUMP" >
-84-->[androidx.profileinstaller:profileinstaller:1.4.0] /private/var/folders/h_/8j0t5jjn29b8gcx9421s3vxc0000gn/T/cursor-sandbox-cache/287e19a097c963a794541d18609b4833/gradle/caches/9.6.1/transforms/89552a64ba6df723162d700045c0ed6d/transformed/profileinstaller-1.4.0/AndroidManifest.xml:39:13-57
-85            <intent-filter>
-85-->[androidx.profileinstaller:profileinstaller:1.4.0] /private/var/folders/h_/8j0t5jjn29b8gcx9421s3vxc0000gn/T/cursor-sandbox-cache/287e19a097c963a794541d18609b4833/gradle/caches/9.6.1/transforms/89552a64ba6df723162d700045c0ed6d/transformed/profileinstaller-1.4.0/AndroidManifest.xml:40:13-42:29
-86                <action android:name="androidx.profileinstaller.action.INSTALL_PROFILE" />
-86-->[androidx.profileinstaller:profileinstaller:1.4.0] /private/var/folders/h_/8j0t5jjn29b8gcx9421s3vxc0000gn/T/cursor-sandbox-cache/287e19a097c963a794541d18609b4833/gradle/caches/9.6.1/transforms/89552a64ba6df723162d700045c0ed6d/transformed/profileinstaller-1.4.0/AndroidManifest.xml:41:17-91
-86-->[androidx.profileinstaller:profileinstaller:1.4.0] /private/var/folders/h_/8j0t5jjn29b8gcx9421s3vxc0000gn/T/cursor-sandbox-cache/287e19a097c963a794541d18609b4833/gradle/caches/9.6.1/transforms/89552a64ba6df723162d700045c0ed6d/transformed/profileinstaller-1.4.0/AndroidManifest.xml:41:25-88
-87            </intent-filter>
-88            <intent-filter>
-88-->[androidx.profileinstaller:profileinstaller:1.4.0] /private/var/folders/h_/8j0t5jjn29b8gcx9421s3vxc0000gn/T/cursor-sandbox-cache/287e19a097c963a794541d18609b4833/gradle/caches/9.6.1/transforms/89552a64ba6df723162d700045c0ed6d/transformed/profileinstaller-1.4.0/AndroidManifest.xml:43:13-45:29
-89                <action android:name="androidx.profileinstaller.action.SKIP_FILE" />
-89-->[androidx.profileinstaller:profileinstaller:1.4.0] /private/var/folders/h_/8j0t5jjn29b8gcx9421s3vxc0000gn/T/cursor-sandbox-cache/287e19a097c963a794541d18609b4833/gradle/caches/9.6.1/transforms/89552a64ba6df723162d700045c0ed6d/transformed/profileinstaller-1.4.0/AndroidManifest.xml:44:17-85
-89-->[androidx.profileinstaller:profileinstaller:1.4.0] /private/var/folders/h_/8j0t5jjn29b8gcx9421s3vxc0000gn/T/cursor-sandbox-cache/287e19a097c963a794541d18609b4833/gradle/caches/9.6.1/transforms/89552a64ba6df723162d700045c0ed6d/transformed/profileinstaller-1.4.0/AndroidManifest.xml:44:25-82
-90            </intent-filter>
-91            <intent-filter>
-91-->[androidx.profileinstaller:profileinstaller:1.4.0] /private/var/folders/h_/8j0t5jjn29b8gcx9421s3vxc0000gn/T/cursor-sandbox-cache/287e19a097c963a794541d18609b4833/gradle/caches/9.6.1/transforms/89552a64ba6df723162d700045c0ed6d/transformed/profileinstaller-1.4.0/AndroidManifest.xml:46:13-48:29
-92                <action android:name="androidx.profileinstaller.action.SAVE_PROFILE" />
-92-->[androidx.profileinstaller:profileinstaller:1.4.0] /private/var/folders/h_/8j0t5jjn29b8gcx9421s3vxc0000gn/T/cursor-sandbox-cache/287e19a097c963a794541d18609b4833/gradle/caches/9.6.1/transforms/89552a64ba6df723162d700045c0ed6d/transformed/profileinstaller-1.4.0/AndroidManifest.xml:47:17-88
-92-->[androidx.profileinstaller:profileinstaller:1.4.0] /private/var/folders/h_/8j0t5jjn29b8gcx9421s3vxc0000gn/T/cursor-sandbox-cache/287e19a097c963a794541d18609b4833/gradle/caches/9.6.1/transforms/89552a64ba6df723162d700045c0ed6d/transformed/profileinstaller-1.4.0/AndroidManifest.xml:47:25-85
-93            </intent-filter>
-94            <intent-filter>
-94-->[androidx.profileinstaller:profileinstaller:1.4.0] /private/var/folders/h_/8j0t5jjn29b8gcx9421s3vxc0000gn/T/cursor-sandbox-cache/287e19a097c963a794541d18609b4833/gradle/caches/9.6.1/transforms/89552a64ba6df723162d700045c0ed6d/transformed/profileinstaller-1.4.0/AndroidManifest.xml:49:13-51:29
-95                <action android:name="androidx.profileinstaller.action.BENCHMARK_OPERATION" />
-95-->[androidx.profileinstaller:profileinstaller:1.4.0] /private/var/folders/h_/8j0t5jjn29b8gcx9421s3vxc0000gn/T/cursor-sandbox-cache/287e19a097c963a794541d18609b4833/gradle/caches/9.6.1/transforms/89552a64ba6df723162d700045c0ed6d/transformed/profileinstaller-1.4.0/AndroidManifest.xml:50:17-95
-95-->[androidx.profileinstaller:profileinstaller:1.4.0] /private/var/folders/h_/8j0t5jjn29b8gcx9421s3vxc0000gn/T/cursor-sandbox-cache/287e19a097c963a794541d18609b4833/gradle/caches/9.6.1/transforms/89552a64ba6df723162d700045c0ed6d/transformed/profileinstaller-1.4.0/AndroidManifest.xml:50:25-92
+30        <intent>
+30-->/Users/mac/Downloads/PSC/contact/contact-android/app/src/main/AndroidManifest.xml:20:9-23:18
+31            <action android:name="android.intent.action.INSERT" />
+31-->/Users/mac/Downloads/PSC/contact/contact-android/app/src/main/AndroidManifest.xml:9:13-67
+31-->/Users/mac/Downloads/PSC/contact/contact-android/app/src/main/AndroidManifest.xml:9:21-64
+32
+33            <data
+33-->/Users/mac/Downloads/PSC/contact/contact-android/app/src/main/AndroidManifest.xml:10:13-71
+34                android:host="com.android.contacts"
+34-->/Users/mac/Downloads/PSC/contact/contact-android/app/src/main/AndroidManifest.xml:22:44-79
+35                android:scheme="content" />
+35-->/Users/mac/Downloads/PSC/contact/contact-android/app/src/main/AndroidManifest.xml:22:19-43
+36        </intent>
+37        <intent>
+37-->/Users/mac/Downloads/PSC/contact/contact-android/app/src/main/AndroidManifest.xml:24:9-27:18
+38            <action android:name="android.intent.action.INSERT_OR_EDIT" />
+38-->/Users/mac/Downloads/PSC/contact/contact-android/app/src/main/AndroidManifest.xml:25:13-75
+38-->/Users/mac/Downloads/PSC/contact/contact-android/app/src/main/AndroidManifest.xml:25:21-72
+39
+40            <data android:mimeType="vnd.android.cursor.item/contact" />
+40-->/Users/mac/Downloads/PSC/contact/contact-android/app/src/main/AndroidManifest.xml:10:13-71
+40-->/Users/mac/Downloads/PSC/contact/contact-android/app/src/main/AndroidManifest.xml:10:19-68
+41        </intent>
+42        <intent>
+42-->/Users/mac/Downloads/PSC/contact/contact-android/app/src/main/AndroidManifest.xml:28:9-31:18
+43            <action android:name="android.intent.action.INSERT_OR_EDIT" />
+43-->/Users/mac/Downloads/PSC/contact/contact-android/app/src/main/AndroidManifest.xml:25:13-75
+43-->/Users/mac/Downloads/PSC/contact/contact-android/app/src/main/AndroidManifest.xml:25:21-72
+44
+45            <data android:mimeType="vnd.android.cursor.dir/contact" />
+45-->/Users/mac/Downloads/PSC/contact/contact-android/app/src/main/AndroidManifest.xml:10:13-71
+45-->/Users/mac/Downloads/PSC/contact/contact-android/app/src/main/AndroidManifest.xml:10:19-68
+46        </intent>
+47
+48        <package android:name="com.google.android.contacts" />
+48-->/Users/mac/Downloads/PSC/contact/contact-android/app/src/main/AndroidManifest.xml:32:9-63
+48-->/Users/mac/Downloads/PSC/contact/contact-android/app/src/main/AndroidManifest.xml:32:18-60
+49        <package android:name="com.android.contacts" />
+49-->/Users/mac/Downloads/PSC/contact/contact-android/app/src/main/AndroidManifest.xml:33:9-56
+49-->/Users/mac/Downloads/PSC/contact/contact-android/app/src/main/AndroidManifest.xml:33:18-53
+50        <package android:name="com.samsung.android.app.contacts" />
+50-->/Users/mac/Downloads/PSC/contact/contact-android/app/src/main/AndroidManifest.xml:34:9-68
+50-->/Users/mac/Downloads/PSC/contact/contact-android/app/src/main/AndroidManifest.xml:34:18-65
+51        <package android:name="com.samsung.android.contacts" />
+51-->/Users/mac/Downloads/PSC/contact/contact-android/app/src/main/AndroidManifest.xml:35:9-64
+51-->/Users/mac/Downloads/PSC/contact/contact-android/app/src/main/AndroidManifest.xml:35:18-61
+52        <package android:name="com.huawei.contacts" />
+52-->/Users/mac/Downloads/PSC/contact/contact-android/app/src/main/AndroidManifest.xml:36:9-55
+52-->/Users/mac/Downloads/PSC/contact/contact-android/app/src/main/AndroidManifest.xml:36:18-52
+53        <package android:name="com.hihonor.contacts" />
+53-->/Users/mac/Downloads/PSC/contact/contact-android/app/src/main/AndroidManifest.xml:37:9-56
+53-->/Users/mac/Downloads/PSC/contact/contact-android/app/src/main/AndroidManifest.xml:37:18-53
+54        <package android:name="com.miui.contacts" />
+54-->/Users/mac/Downloads/PSC/contact/contact-android/app/src/main/AndroidManifest.xml:38:9-53
+54-->/Users/mac/Downloads/PSC/contact/contact-android/app/src/main/AndroidManifest.xml:38:18-50
+55        <package android:name="com.xiaomi.contacts" />
+55-->/Users/mac/Downloads/PSC/contact/contact-android/app/src/main/AndroidManifest.xml:39:9-55
+55-->/Users/mac/Downloads/PSC/contact/contact-android/app/src/main/AndroidManifest.xml:39:18-52
+56        <package android:name="com.coloros.contacts" />
+56-->/Users/mac/Downloads/PSC/contact/contact-android/app/src/main/AndroidManifest.xml:40:9-56
+56-->/Users/mac/Downloads/PSC/contact/contact-android/app/src/main/AndroidManifest.xml:40:18-53
+57        <package android:name="com.oplus.contacts" />
+57-->/Users/mac/Downloads/PSC/contact/contact-android/app/src/main/AndroidManifest.xml:41:9-54
+57-->/Users/mac/Downloads/PSC/contact/contact-android/app/src/main/AndroidManifest.xml:41:18-51
+58        <package android:name="com.oneplus.contacts" />
+58-->/Users/mac/Downloads/PSC/contact/contact-android/app/src/main/AndroidManifest.xml:42:9-56
+58-->/Users/mac/Downloads/PSC/contact/contact-android/app/src/main/AndroidManifest.xml:42:18-53
+59        <package android:name="com.vivo.contacts" />
+59-->/Users/mac/Downloads/PSC/contact/contact-android/app/src/main/AndroidManifest.xml:43:9-53
+59-->/Users/mac/Downloads/PSC/contact/contact-android/app/src/main/AndroidManifest.xml:43:18-50
+60        <package android:name="com.iqoo.contacts" />
+60-->/Users/mac/Downloads/PSC/contact/contact-android/app/src/main/AndroidManifest.xml:44:9-53
+60-->/Users/mac/Downloads/PSC/contact/contact-android/app/src/main/AndroidManifest.xml:44:18-50
+61        <package android:name="com.sonymobile.android.contacts" />
+61-->/Users/mac/Downloads/PSC/contact/contact-android/app/src/main/AndroidManifest.xml:45:9-67
+61-->/Users/mac/Downloads/PSC/contact/contact-android/app/src/main/AndroidManifest.xml:45:18-64
+62        <package android:name="com.motorola.contacts" />
+62-->/Users/mac/Downloads/PSC/contact/contact-android/app/src/main/AndroidManifest.xml:46:9-57
+62-->/Users/mac/Downloads/PSC/contact/contact-android/app/src/main/AndroidManifest.xml:46:18-54
+63        <package android:name="com.asus.contacts" />
+63-->/Users/mac/Downloads/PSC/contact/contact-android/app/src/main/AndroidManifest.xml:47:9-53
+63-->/Users/mac/Downloads/PSC/contact/contact-android/app/src/main/AndroidManifest.xml:47:18-50
+64        <package android:name="com.lge.contacts" />
+64-->/Users/mac/Downloads/PSC/contact/contact-android/app/src/main/AndroidManifest.xml:48:9-52
+64-->/Users/mac/Downloads/PSC/contact/contact-android/app/src/main/AndroidManifest.xml:48:18-49
+65        <package android:name="com.htc.contacts" />
+65-->/Users/mac/Downloads/PSC/contact/contact-android/app/src/main/AndroidManifest.xml:49:9-52
+65-->/Users/mac/Downloads/PSC/contact/contact-android/app/src/main/AndroidManifest.xml:49:18-49
+66        <package android:name="com.transsion.contacts" />
+66-->/Users/mac/Downloads/PSC/contact/contact-android/app/src/main/AndroidManifest.xml:50:9-58
+66-->/Users/mac/Downloads/PSC/contact/contact-android/app/src/main/AndroidManifest.xml:50:18-55
+67        <package android:name="com.android.contacts.honor" />
+67-->/Users/mac/Downloads/PSC/contact/contact-android/app/src/main/AndroidManifest.xml:51:9-62
+67-->/Users/mac/Downloads/PSC/contact/contact-android/app/src/main/AndroidManifest.xml:51:18-59
+68    </queries>
+69
+70    <permission
+70-->[androidx.core:core:1.13.0] /private/var/folders/h_/8j0t5jjn29b8gcx9421s3vxc0000gn/T/cursor-sandbox-cache/64447c5c1550606edc7ed08b09fd5081/gradle/caches/9.6.1/transforms/d8feafd9b68db3c41170229665336bb9/transformed/core-1.13.0/AndroidManifest.xml:22:5-24:47
+71        android:name="com.sandai.contact.DYNAMIC_RECEIVER_NOT_EXPORTED_PERMISSION"
+71-->[androidx.core:core:1.13.0] /private/var/folders/h_/8j0t5jjn29b8gcx9421s3vxc0000gn/T/cursor-sandbox-cache/64447c5c1550606edc7ed08b09fd5081/gradle/caches/9.6.1/transforms/d8feafd9b68db3c41170229665336bb9/transformed/core-1.13.0/AndroidManifest.xml:23:9-81
+72        android:protectionLevel="signature" />
+72-->[androidx.core:core:1.13.0] /private/var/folders/h_/8j0t5jjn29b8gcx9421s3vxc0000gn/T/cursor-sandbox-cache/64447c5c1550606edc7ed08b09fd5081/gradle/caches/9.6.1/transforms/d8feafd9b68db3c41170229665336bb9/transformed/core-1.13.0/AndroidManifest.xml:24:9-44
+73
+74    <uses-permission android:name="com.sandai.contact.DYNAMIC_RECEIVER_NOT_EXPORTED_PERMISSION" />
+74-->[androidx.core:core:1.13.0] /private/var/folders/h_/8j0t5jjn29b8gcx9421s3vxc0000gn/T/cursor-sandbox-cache/64447c5c1550606edc7ed08b09fd5081/gradle/caches/9.6.1/transforms/d8feafd9b68db3c41170229665336bb9/transformed/core-1.13.0/AndroidManifest.xml:26:5-97
+74-->[androidx.core:core:1.13.0] /private/var/folders/h_/8j0t5jjn29b8gcx9421s3vxc0000gn/T/cursor-sandbox-cache/64447c5c1550606edc7ed08b09fd5081/gradle/caches/9.6.1/transforms/d8feafd9b68db3c41170229665336bb9/transformed/core-1.13.0/AndroidManifest.xml:26:22-94
+75
+76    <application
+76-->/Users/mac/Downloads/PSC/contact/contact-android/app/src/main/AndroidManifest.xml:54:5-72:19
+77        android:allowBackup="false"
+77-->/Users/mac/Downloads/PSC/contact/contact-android/app/src/main/AndroidManifest.xml:55:9-36
+78        android:appComponentFactory="androidx.core.app.CoreComponentFactory"
+78-->[androidx.core:core:1.13.0] /private/var/folders/h_/8j0t5jjn29b8gcx9421s3vxc0000gn/T/cursor-sandbox-cache/64447c5c1550606edc7ed08b09fd5081/gradle/caches/9.6.1/transforms/d8feafd9b68db3c41170229665336bb9/transformed/core-1.13.0/AndroidManifest.xml:28:18-86
+79        android:debuggable="true"
+80        android:extractNativeLibs="false"
+80-->INJECTED
+81        android:icon="@drawable/ic_launcher"
+81-->/Users/mac/Downloads/PSC/contact/contact-android/app/src/main/AndroidManifest.xml:56:9-45
+82        android:label="@string/app_name"
+82-->/Users/mac/Downloads/PSC/contact/contact-android/app/src/main/AndroidManifest.xml:57:9-41
+83        android:networkSecurityConfig="@xml/network_security_config"
+83-->/Users/mac/Downloads/PSC/contact/contact-android/app/src/main/AndroidManifest.xml:58:9-69
+84        android:supportsRtl="true"
+84-->/Users/mac/Downloads/PSC/contact/contact-android/app/src/main/AndroidManifest.xml:59:9-35
+85        android:theme="@style/Theme.SandaiContact"
+85-->/Users/mac/Downloads/PSC/contact/contact-android/app/src/main/AndroidManifest.xml:60:9-51
+86        android:usesCleartextTraffic="false" >
+86-->/Users/mac/Downloads/PSC/contact/contact-android/app/src/main/AndroidManifest.xml:61:9-45
+87        <activity
+87-->/Users/mac/Downloads/PSC/contact/contact-android/app/src/main/AndroidManifest.xml:62:9-71:20
+88            android:name="com.sandai.contact.MainActivity"
+88-->/Users/mac/Downloads/PSC/contact/contact-android/app/src/main/AndroidManifest.xml:63:13-41
+89            android:configChanges="orientation|screenSize|keyboardHidden"
+89-->/Users/mac/Downloads/PSC/contact/contact-android/app/src/main/AndroidManifest.xml:65:13-74
+90            android:exported="true"
+90-->/Users/mac/Downloads/PSC/contact/contact-android/app/src/main/AndroidManifest.xml:64:13-36
+91            android:windowSoftInputMode="adjustResize" >
+91-->/Users/mac/Downloads/PSC/contact/contact-android/app/src/main/AndroidManifest.xml:66:13-55
+92            <intent-filter>
+92-->/Users/mac/Downloads/PSC/contact/contact-android/app/src/main/AndroidManifest.xml:67:13-70:29
+93                <action android:name="android.intent.action.MAIN" />
+93-->/Users/mac/Downloads/PSC/contact/contact-android/app/src/main/AndroidManifest.xml:68:17-69
+93-->/Users/mac/Downloads/PSC/contact/contact-android/app/src/main/AndroidManifest.xml:68:25-66
+94
+95                <category android:name="android.intent.category.LAUNCHER" />
+95-->/Users/mac/Downloads/PSC/contact/contact-android/app/src/main/AndroidManifest.xml:69:17-77
+95-->/Users/mac/Downloads/PSC/contact/contact-android/app/src/main/AndroidManifest.xml:69:27-74
 96            </intent-filter>
-97        </receiver>
-98    </application>
-99
-100</manifest>
+97        </activity>
+98
+99        <provider
+99-->[androidx.emoji2:emoji2:1.3.0] /private/var/folders/h_/8j0t5jjn29b8gcx9421s3vxc0000gn/T/cursor-sandbox-cache/64447c5c1550606edc7ed08b09fd5081/gradle/caches/9.6.1/transforms/b640c498420e802825b8116efc436630/transformed/emoji2-1.3.0/AndroidManifest.xml:24:9-32:20
+100            android:name="androidx.startup.InitializationProvider"
+100-->[androidx.emoji2:emoji2:1.3.0] /private/var/folders/h_/8j0t5jjn29b8gcx9421s3vxc0000gn/T/cursor-sandbox-cache/64447c5c1550606edc7ed08b09fd5081/gradle/caches/9.6.1/transforms/b640c498420e802825b8116efc436630/transformed/emoji2-1.3.0/AndroidManifest.xml:25:13-67
+101            android:authorities="com.sandai.contact.androidx-startup"
+101-->[androidx.emoji2:emoji2:1.3.0] /private/var/folders/h_/8j0t5jjn29b8gcx9421s3vxc0000gn/T/cursor-sandbox-cache/64447c5c1550606edc7ed08b09fd5081/gradle/caches/9.6.1/transforms/b640c498420e802825b8116efc436630/transformed/emoji2-1.3.0/AndroidManifest.xml:26:13-68
+102            android:exported="false" >
+102-->[androidx.emoji2:emoji2:1.3.0] /private/var/folders/h_/8j0t5jjn29b8gcx9421s3vxc0000gn/T/cursor-sandbox-cache/64447c5c1550606edc7ed08b09fd5081/gradle/caches/9.6.1/transforms/b640c498420e802825b8116efc436630/transformed/emoji2-1.3.0/AndroidManifest.xml:27:13-37
+103            <meta-data
+103-->[androidx.emoji2:emoji2:1.3.0] /private/var/folders/h_/8j0t5jjn29b8gcx9421s3vxc0000gn/T/cursor-sandbox-cache/64447c5c1550606edc7ed08b09fd5081/gradle/caches/9.6.1/transforms/b640c498420e802825b8116efc436630/transformed/emoji2-1.3.0/AndroidManifest.xml:29:13-31:52
+104                android:name="androidx.emoji2.text.EmojiCompatInitializer"
+104-->[androidx.emoji2:emoji2:1.3.0] /private/var/folders/h_/8j0t5jjn29b8gcx9421s3vxc0000gn/T/cursor-sandbox-cache/64447c5c1550606edc7ed08b09fd5081/gradle/caches/9.6.1/transforms/b640c498420e802825b8116efc436630/transformed/emoji2-1.3.0/AndroidManifest.xml:30:17-75
+105                android:value="androidx.startup" />
+105-->[androidx.emoji2:emoji2:1.3.0] /private/var/folders/h_/8j0t5jjn29b8gcx9421s3vxc0000gn/T/cursor-sandbox-cache/64447c5c1550606edc7ed08b09fd5081/gradle/caches/9.6.1/transforms/b640c498420e802825b8116efc436630/transformed/emoji2-1.3.0/AndroidManifest.xml:31:17-49
+106            <meta-data
+106-->[androidx.lifecycle:lifecycle-process:2.6.2] /private/var/folders/h_/8j0t5jjn29b8gcx9421s3vxc0000gn/T/cursor-sandbox-cache/64447c5c1550606edc7ed08b09fd5081/gradle/caches/9.6.1/transforms/f56cd886522fc61b85ddd81635d48c68/transformed/lifecycle-process-2.6.2/AndroidManifest.xml:29:13-31:52
+107                android:name="androidx.lifecycle.ProcessLifecycleInitializer"
+107-->[androidx.lifecycle:lifecycle-process:2.6.2] /private/var/folders/h_/8j0t5jjn29b8gcx9421s3vxc0000gn/T/cursor-sandbox-cache/64447c5c1550606edc7ed08b09fd5081/gradle/caches/9.6.1/transforms/f56cd886522fc61b85ddd81635d48c68/transformed/lifecycle-process-2.6.2/AndroidManifest.xml:30:17-78
+108                android:value="androidx.startup" />
+108-->[androidx.lifecycle:lifecycle-process:2.6.2] /private/var/folders/h_/8j0t5jjn29b8gcx9421s3vxc0000gn/T/cursor-sandbox-cache/64447c5c1550606edc7ed08b09fd5081/gradle/caches/9.6.1/transforms/f56cd886522fc61b85ddd81635d48c68/transformed/lifecycle-process-2.6.2/AndroidManifest.xml:31:17-49
+109            <meta-data
+109-->[androidx.profileinstaller:profileinstaller:1.4.0] /private/var/folders/h_/8j0t5jjn29b8gcx9421s3vxc0000gn/T/cursor-sandbox-cache/64447c5c1550606edc7ed08b09fd5081/gradle/caches/9.6.1/transforms/89552a64ba6df723162d700045c0ed6d/transformed/profileinstaller-1.4.0/AndroidManifest.xml:29:13-31:52
+110                android:name="androidx.profileinstaller.ProfileInstallerInitializer"
+110-->[androidx.profileinstaller:profileinstaller:1.4.0] /private/var/folders/h_/8j0t5jjn29b8gcx9421s3vxc0000gn/T/cursor-sandbox-cache/64447c5c1550606edc7ed08b09fd5081/gradle/caches/9.6.1/transforms/89552a64ba6df723162d700045c0ed6d/transformed/profileinstaller-1.4.0/AndroidManifest.xml:30:17-85
+111                android:value="androidx.startup" />
+111-->[androidx.profileinstaller:profileinstaller:1.4.0] /private/var/folders/h_/8j0t5jjn29b8gcx9421s3vxc0000gn/T/cursor-sandbox-cache/64447c5c1550606edc7ed08b09fd5081/gradle/caches/9.6.1/transforms/89552a64ba6df723162d700045c0ed6d/transformed/profileinstaller-1.4.0/AndroidManifest.xml:31:17-49
+112        </provider>
+113
+114        <receiver
+114-->[androidx.profileinstaller:profileinstaller:1.4.0] /private/var/folders/h_/8j0t5jjn29b8gcx9421s3vxc0000gn/T/cursor-sandbox-cache/64447c5c1550606edc7ed08b09fd5081/gradle/caches/9.6.1/transforms/89552a64ba6df723162d700045c0ed6d/transformed/profileinstaller-1.4.0/AndroidManifest.xml:34:9-52:20
+115            android:name="androidx.profileinstaller.ProfileInstallReceiver"
+115-->[androidx.profileinstaller:profileinstaller:1.4.0] /private/var/folders/h_/8j0t5jjn29b8gcx9421s3vxc0000gn/T/cursor-sandbox-cache/64447c5c1550606edc7ed08b09fd5081/gradle/caches/9.6.1/transforms/89552a64ba6df723162d700045c0ed6d/transformed/profileinstaller-1.4.0/AndroidManifest.xml:35:13-76
+116            android:directBootAware="false"
+116-->[androidx.profileinstaller:profileinstaller:1.4.0] /private/var/folders/h_/8j0t5jjn29b8gcx9421s3vxc0000gn/T/cursor-sandbox-cache/64447c5c1550606edc7ed08b09fd5081/gradle/caches/9.6.1/transforms/89552a64ba6df723162d700045c0ed6d/transformed/profileinstaller-1.4.0/AndroidManifest.xml:36:13-44
+117            android:enabled="true"
+117-->[androidx.profileinstaller:profileinstaller:1.4.0] /private/var/folders/h_/8j0t5jjn29b8gcx9421s3vxc0000gn/T/cursor-sandbox-cache/64447c5c1550606edc7ed08b09fd5081/gradle/caches/9.6.1/transforms/89552a64ba6df723162d700045c0ed6d/transformed/profileinstaller-1.4.0/AndroidManifest.xml:37:13-35
+118            android:exported="true"
+118-->[androidx.profileinstaller:profileinstaller:1.4.0] /private/var/folders/h_/8j0t5jjn29b8gcx9421s3vxc0000gn/T/cursor-sandbox-cache/64447c5c1550606edc7ed08b09fd5081/gradle/caches/9.6.1/transforms/89552a64ba6df723162d700045c0ed6d/transformed/profileinstaller-1.4.0/AndroidManifest.xml:38:13-36
+119            android:permission="android.permission.DUMP" >
+119-->[androidx.profileinstaller:profileinstaller:1.4.0] /private/var/folders/h_/8j0t5jjn29b8gcx9421s3vxc0000gn/T/cursor-sandbox-cache/64447c5c1550606edc7ed08b09fd5081/gradle/caches/9.6.1/transforms/89552a64ba6df723162d700045c0ed6d/transformed/profileinstaller-1.4.0/AndroidManifest.xml:39:13-57
+120            <intent-filter>
+120-->[androidx.profileinstaller:profileinstaller:1.4.0] /private/var/folders/h_/8j0t5jjn29b8gcx9421s3vxc0000gn/T/cursor-sandbox-cache/64447c5c1550606edc7ed08b09fd5081/gradle/caches/9.6.1/transforms/89552a64ba6df723162d700045c0ed6d/transformed/profileinstaller-1.4.0/AndroidManifest.xml:40:13-42:29
+121                <action android:name="androidx.profileinstaller.action.INSTALL_PROFILE" />
+121-->[androidx.profileinstaller:profileinstaller:1.4.0] /private/var/folders/h_/8j0t5jjn29b8gcx9421s3vxc0000gn/T/cursor-sandbox-cache/64447c5c1550606edc7ed08b09fd5081/gradle/caches/9.6.1/transforms/89552a64ba6df723162d700045c0ed6d/transformed/profileinstaller-1.4.0/AndroidManifest.xml:41:17-91
+121-->[androidx.profileinstaller:profileinstaller:1.4.0] /private/var/folders/h_/8j0t5jjn29b8gcx9421s3vxc0000gn/T/cursor-sandbox-cache/64447c5c1550606edc7ed08b09fd5081/gradle/caches/9.6.1/transforms/89552a64ba6df723162d700045c0ed6d/transformed/profileinstaller-1.4.0/AndroidManifest.xml:41:25-88
+122            </intent-filter>
+123            <intent-filter>
+123-->[androidx.profileinstaller:profileinstaller:1.4.0] /private/var/folders/h_/8j0t5jjn29b8gcx9421s3vxc0000gn/T/cursor-sandbox-cache/64447c5c1550606edc7ed08b09fd5081/gradle/caches/9.6.1/transforms/89552a64ba6df723162d700045c0ed6d/transformed/profileinstaller-1.4.0/AndroidManifest.xml:43:13-45:29
+124                <action android:name="androidx.profileinstaller.action.SKIP_FILE" />
+124-->[androidx.profileinstaller:profileinstaller:1.4.0] /private/var/folders/h_/8j0t5jjn29b8gcx9421s3vxc0000gn/T/cursor-sandbox-cache/64447c5c1550606edc7ed08b09fd5081/gradle/caches/9.6.1/transforms/89552a64ba6df723162d700045c0ed6d/transformed/profileinstaller-1.4.0/AndroidManifest.xml:44:17-85
+124-->[androidx.profileinstaller:profileinstaller:1.4.0] /private/var/folders/h_/8j0t5jjn29b8gcx9421s3vxc0000gn/T/cursor-sandbox-cache/64447c5c1550606edc7ed08b09fd5081/gradle/caches/9.6.1/transforms/89552a64ba6df723162d700045c0ed6d/transformed/profileinstaller-1.4.0/AndroidManifest.xml:44:25-82
+125            </intent-filter>
+126            <intent-filter>
+126-->[androidx.profileinstaller:profileinstaller:1.4.0] /private/var/folders/h_/8j0t5jjn29b8gcx9421s3vxc0000gn/T/cursor-sandbox-cache/64447c5c1550606edc7ed08b09fd5081/gradle/caches/9.6.1/transforms/89552a64ba6df723162d700045c0ed6d/transformed/profileinstaller-1.4.0/AndroidManifest.xml:46:13-48:29
+127                <action android:name="androidx.profileinstaller.action.SAVE_PROFILE" />
+127-->[androidx.profileinstaller:profileinstaller:1.4.0] /private/var/folders/h_/8j0t5jjn29b8gcx9421s3vxc0000gn/T/cursor-sandbox-cache/64447c5c1550606edc7ed08b09fd5081/gradle/caches/9.6.1/transforms/89552a64ba6df723162d700045c0ed6d/transformed/profileinstaller-1.4.0/AndroidManifest.xml:47:17-88
+127-->[androidx.profileinstaller:profileinstaller:1.4.0] /private/var/folders/h_/8j0t5jjn29b8gcx9421s3vxc0000gn/T/cursor-sandbox-cache/64447c5c1550606edc7ed08b09fd5081/gradle/caches/9.6.1/transforms/89552a64ba6df723162d700045c0ed6d/transformed/profileinstaller-1.4.0/AndroidManifest.xml:47:25-85
+128            </intent-filter>
+129            <intent-filter>
+129-->[androidx.profileinstaller:profileinstaller:1.4.0] /private/var/folders/h_/8j0t5jjn29b8gcx9421s3vxc0000gn/T/cursor-sandbox-cache/64447c5c1550606edc7ed08b09fd5081/gradle/caches/9.6.1/transforms/89552a64ba6df723162d700045c0ed6d/transformed/profileinstaller-1.4.0/AndroidManifest.xml:49:13-51:29
+130                <action android:name="androidx.profileinstaller.action.BENCHMARK_OPERATION" />
+130-->[androidx.profileinstaller:profileinstaller:1.4.0] /private/var/folders/h_/8j0t5jjn29b8gcx9421s3vxc0000gn/T/cursor-sandbox-cache/64447c5c1550606edc7ed08b09fd5081/gradle/caches/9.6.1/transforms/89552a64ba6df723162d700045c0ed6d/transformed/profileinstaller-1.4.0/AndroidManifest.xml:50:17-95
+130-->[androidx.profileinstaller:profileinstaller:1.4.0] /private/var/folders/h_/8j0t5jjn29b8gcx9421s3vxc0000gn/T/cursor-sandbox-cache/64447c5c1550606edc7ed08b09fd5081/gradle/caches/9.6.1/transforms/89552a64ba6df723162d700045c0ed6d/transformed/profileinstaller-1.4.0/AndroidManifest.xml:50:25-92
+131            </intent-filter>
+132        </receiver>
+133    </application>
+134
+135</manifest>
